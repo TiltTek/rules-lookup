@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=ec82097b307d626dc0ff19bcb6f0b8f7f651ced737372be78e3aaa87c8af59db -->
+<!-- phil-dev source-sha256=24b6e36136b7b4e5d82c3ba67b0c3cd2a361550f90c8930a6e379e27a4461d43 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,7 +7,18 @@ Tous les changements notables de `tilttek/rules-lookup` seront consignés dans c
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
 
-## Non publié
+## 0.1.2-alpha - 2026-12-26
+
+### Modifié
+
+- Les dépendances de développement nomment `phil/bench`, qui exécute les bancs d'essai.
+
+### Sécurité
+
+- Exige `tilttek/rpg-systems` 0.2.0-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus
+  acceptées.
+
+## 0.1.1-alpha - 2026-12-08
 
 ### Sécurité
 
